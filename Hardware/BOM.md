@@ -16,3 +16,4 @@
 ## Note
 - Prices as of December 2026
 - This BOM does not guarantee the cheapest market prices, nor the availabilty of the products on the links mentioned
+- PCB and USB to ttl converter are optional (used for Arduino Pro Mini only!)
