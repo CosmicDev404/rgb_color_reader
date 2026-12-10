@@ -2,7 +2,7 @@
 | # | Component | Qty | Product | Price | Vendor |
 |---|---|---:|---|---:|---|
 | 1 | Arduino Pro Mini | 1 | [Pro Mini ATMEGA328P 5V/16M](https://robu.in/product/atmega328p-pro-mini-5v-16mhz-compatible-with-arduino/) | ₹199 | [Robu.in](https://robu.in/) |
-| — | Arduino Uno (Alternative) | 1 | [Arduino UNO SMD Compatible](https://harishprojects.com/collections/arduino-boards) | ₹299 | [Harish Projects](https://harishprojects.com/) |
+| — | Arduino Uno (Alternative) | 1 | [Arduino UNO R3](https://harishprojects.com/products/arduino-uno-r3-microcontroller-atmega328p-development-board-2-free-led) | ₹449 | [Harish Projects](https://harishprojects.com/) |
 | 2 | LDR (Light Dependent Resistor) | 1 | [5mm LDR (Pack of 5)](https://harishprojects.com/collections/resistors) | ₹25 | [Harish Projects](https://harishprojects.com/) |
 | 3a | 10kΩ Resistor | 1 | [10KΩ (Pack of 10)](https://quartzcomponents.com/products/10k-ohm-1-4-watt-resistor) | ₹7 | [Quartz Components](https://quartzcomponents.com/) |
 | 3b | 100Ω Resistor | 2 | [100Ω (Pack of 10)](https://quartzcomponents.com/products/100-ohm-1-4-watt-resistor-with-1-tolerance-pack-of-10) | ₹8 | [Quartz Components](https://quartzcomponents.com/) |
