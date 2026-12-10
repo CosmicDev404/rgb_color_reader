@@ -1,5 +1,5 @@
 
-| # | Component | Qty | Product | Price | Vendor |
+| # | Component | Qty | Product | Total Price | Vendor |
 |---|---|---:|---|---:|---|
 | 1 | Arduino Pro Mini | 1 | [Pro Mini ATMEGA328P 5V/16M](https://robu.in/product/atmega328p-pro-mini-5v-16mhz-compatible-with-arduino/) | ₹199 | [Robu.in](https://robu.in/) |
 | — | Arduino Uno (Alternative) | 1 | [Arduino UNO R3](https://harishprojects.com/products/arduino-uno-r3-microcontroller-atmega328p-development-board-2-free-led) | ₹449 | [Harish Projects](https://harishprojects.com/) |
@@ -11,4 +11,8 @@
 | 5 | 0.96" I2C OLED Display | 1 | [SSD1306 OLED 128×64](https://robu.in/product/oled-with-ssd1306/) | ₹179 | [Robu.in](https://robu.in/) |
 | 7 | Micro USB Female 5-Pin | 1 | [Micro USB Type-B Connector](https://robu.in/product/micro-usb-type-b-female-5-pin-through-hole-connector/) | ₹3.37 | [Robu.in](https://robu.in/) |
 | 8 | 6×6×8mm Push Buttons | 3 | [Tactile Push Button](https://robu.in/product/6x6x8mm-tactile-push-button-switch-pack-of-20/) | ₹4.95 | [Robu.in](https://robu.in/) |
-| 9 | 2.54mm Female Headers | 26 pins | [1×40 Female Header Strip](https://robu.in/product/2-54mm-1x40-pin-female-single-row-header-strip-pack-of-10/) | ~₹60 | [Robu.in](https://robu.in/) |
+| 9 | 2.54mm Female Headers | 26 pins | [1×40 Female Header Strip](https://robu.in/product/2-54mm-1x40-pin-female-single-row-header-strip-pack-of-10/) | ~₹12 | [Robu.in](https://robu.in/) |
+
+## Note
+- Prices as of December 2026
+- This BOM does not guarantee the cheapest market prices, nor the availabilty of the products on the links mentioned
